@@ -3,3 +3,6 @@ dist
 .DS_Store
 docs/plans/
 docs/superpowers/
+
+.claude/*
+!.claude/settings.json
